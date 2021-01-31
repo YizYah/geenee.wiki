@@ -8,9 +8,9 @@ You have access everywhere to the full list of partials in the `partials` direct
 [This example](https://github.com/YizYah/basicNsFrontTemplate/tree/master/partials) shows some subdirectories and a number of examples.  Many clauses that appear in multiple types of files are used.
  
 # Helpers
-There are three sources for helpers currently at your disposal in `ns-flip`:
+There are three sources for helpers currently at your disposal in `geenee`:
 
-1. `ns-flip` provides the full use of the [just-handlebars-helpers](https://www.npmjs.com/package/just-handlebars-helpers) package.  That will probably be enhanced or replaced with [handlebars-helpers](https://www.npmjs.com/package/handlebars-helpers) soon.
+1. `geenee` provides the full use of the [just-handlebars-helpers](https://www.npmjs.com/package/just-handlebars-helpers) package.  That will probably be enhanced or replaced with [handlebars-helpers](https://www.npmjs.com/package/handlebars-helpers) soon.
 
     For instance, `{{capitalizeFirst 'just wow'}}` produces `Just wow` and `{{and value1 value2}}` will result in the `value1 && value2` (useful for `{{#if}} for instance).
 
@@ -18,7 +18,7 @@ There are three sources for helpers currently at your disposal in `ns-flip`:
     * `{{safe text}}` shows `text` without escape characters.  That is helpful if you are getting unwanted escapes of certain special characters such as quote marks.
     * `{{curly true}}` produces a left curly brace `{`,  {{curly false}} returns `}`.
 
-3. The `helpers` directory should contain any helpers that you create.  Since `ns-flip` is written with typescript, your helpers should be in typescript as well, with a `.ts` extension.
+3. The `helpers` directory should contain any helpers that you create.  Since `geenee` is written with typescript, your helpers should be in typescript as well, with a `.ts` extension.
 
     See [this example](https://github.com/YizYah/basicNsFrontTemplate/tree/master/helpers) for some ideas.
 
@@ -29,7 +29,7 @@ The context varies a bit for each of the three types of files (standard, static 
 
 ## Shared Context Elements
 ### names
-`ns-flip` context includes a `names` object that contains, minimally, these values for naming an instance for a file:
+`geenee` context includes a `names` object that contains, minimally, these values for naming an instance for a file:
 * singular: the name starting with uppercase [useful for a component class, for instance]
 * singularLowercase: component [useful for a component instance]
 * plural: a pluralized version of `singular`
@@ -68,22 +68,22 @@ In addition to the [shared elements above](#shared-context-elements), a dynamic 
     * stackInfo: info about the stack (derived from the ns file)
     * childrenInfo: info about the children in a unit for a given component (again, derived from the ns file)
 
-For instance, in this [sample config file](https://github.com/YizYah/basicNsFrontTemplate/blob/master/config.yml) you can find a list of `dataFunctionTypes` that refer to an earlier list of `componentTypes`.  When an ns file (see the [sample ns file](https://github.com/YizYah/basicNsFrontTemplate/blob/master/sample.ns.yml)) for the template uses a dataFunctionType, `ns-flip` loads into contextForDynamic an object `boilerPlateInfo` that includes `componentType` for any given file.  
+For instance, in this [sample config file](https://github.com/YizYah/basicNsFrontTemplate/blob/master/config.yml) you can find a list of `dataFunctionTypes` that refer to an earlier list of `componentTypes`.  When an ns file (see the [sample ns file](https://github.com/YizYah/basicNsFrontTemplate/blob/master/sample.ns.yml)) for the template uses a dataFunctionType, `geenee` loads into contextForDynamic an object `boilerPlateInfo` that includes `componentType` for any given file.  
 
 So your partials can refer to `boilerPlateInfo.componentType`.  For an example, see the next section ([Conditional Branching](#conditional-branching)).
 
-As with all Handlebars helpers, you must explicitly specify their parameters and they do not have access to the full `ns-flip` contextForDynamic.
+As with all Handlebars helpers, you must explicitly specify their parameters and they do not have access to the full `geenee` contextForDynamic.
 
 # Conditional Branching
-`ns-flip` provides the full use of the [just-handlebars-helpers](https://www.npmjs.com/package/just-handlebars-helpers) package for the sake of basic conditions. For instance, that permits you to check a value in your contextForDynamic and conditionally branch.  
+`geenee` provides the full use of the [just-handlebars-helpers](https://www.npmjs.com/package/just-handlebars-helpers) package for the sake of basic conditions. For instance, that permits you to check a value in your contextForDynamic and conditionally branch.  
 
 Here is an [example of conditional branching from contextForDynamic](https://github.com/YizYah/basicNsFrontTemplate/blob/master/partials/BUTTON_SECTION.hbs).  One element of the contextForDynamic is `boilerPlateInfo`, which contains a key `componentType`.  There is some basic branching here based on that value.  Another key of `boilerPlateInfo` is `nodeType`, which is used in an embedded branch.
 
 
 ## fileInfo
-The `fileInfo` object contains two keys, useful for standard `ns-flip` file identification when storing and retrieving custom code modifications.
+The `fileInfo` object contains two keys, useful for standard `geenee` file identification when storing and retrieving custom code modifications.
 
 * unitName: a name for a dynamic unit, or group of files. 
 * component: the specific dynamic component or specific file.
 
-This gets inserted at the beginning of a file in an `ns__file` comment for the sake of ns-flip.  You normally don't have to do anthing with it.
+This gets inserted at the beginning of a file in an `ns__file` comment for the sake of geenee.  You normally don't have to do anthing with it.

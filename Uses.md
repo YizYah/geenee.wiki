@@ -1,4 +1,4 @@
-There are a number of common use cases for `ns-flip`.  Most take advantage of [distributed maintenance](Home#distributed-maintenance).
+There are a number of common use cases for `geenee`.  Most take advantage of [distributed maintenance](Home#distributed-maintenance).
 
 # Promotion
 Maybe you want to promote a particular framework or tool with templates.
@@ -12,7 +12,7 @@ You might even provide multiple templates with the same input types, so that pot
 # Standard Code Base Creation 
 If you regularly create similar code bases, you could save yourself a lot of time.  Not just creating them, but also maintaining them over time.
 
-For instance, an app development company usually evolves fairly consistent preferred architectures.  `ns-flip` makes them much easier to use and to update.
+For instance, an app development company usually evolves fairly consistent preferred architectures.  `geenee` makes them much easier to use and to update.
 
 # Outsourcing
 It is hard to coordinate between developers.  They tend to prefer to do things in different ways.  But maintaining a clear separation between templated and custom code makes it far simpler to hire someone for a single change that won't affect the rest of the code.
@@ -28,4 +28,4 @@ Sometimes, you find that you want to update your architecture entirely.  In some
 
 [Home Page for Documentation](Home)
 
-[NPM Page](https://www.npmjs.com/package/ns-flip)
+[NPM Page](https://www.npmjs.com/package/geenee)

@@ -15,7 +15,7 @@
 
 # Template Creation
 * [Steps](Creating-Templates)
-* [Handlebars in `ns-flip`](Handlebars-in-ns-flip)
+* [Handlebars in `geenee`](Handlebars-in-geenee)
 * Detailed Info
     * [Basic Folder Structure](Basic-Folder-Structure)
     * [Setup Sequence](Setup-Sequence)

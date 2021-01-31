@@ -13,4 +13,4 @@
 
 
 # Suggestions
-Please [send suggestions](https://spectrum.chat/ns-flip/ideas?tab=posts) in our Spectrum community.
+Please [send suggestions](https://github.com/YizYah/geenee/discussions/ideas) in our Spectrum community.

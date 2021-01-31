@@ -24,7 +24,7 @@ These are the steps performed by `ns newtemplate`. You can do them manually if y
    TEMPLATE=~/ns/templates/ns-template-<description>
    mkdir $TEMPLATE
     ``` 
-    We are recommending that you call the file `ns-template-<description>`, so that if you decide to release it on `npm` it will be easy for people who want to use `ns-flip` templates to find.
+    We are recommending that you call the file `ns-template-<description>`, so that if you decide to release it on `npm` it will be easy for people who want to use `geenee` templates to find.
 
     Then create the [basic directories](Basic-Folder-Structure).  
 

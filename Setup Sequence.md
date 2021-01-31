@@ -1,7 +1,7 @@
 Steps to create the setup sequence:
 ![](images/setup-sequence-steps.png)
 
-`ns-flip` lets you create a "placeholder" builder for whatever type of app you are templating.  You can think of it as the equivalent of what `create-react-app` is for a React application. So if you want the world to use a certain type of app, you can make a placeholder version quickly with `ns-flip`.  
+`geenee` lets you create a "placeholder" builder for whatever type of app you are templating.  You can think of it as the equivalent of what `create-react-app` is for a React application. So if you want the world to use a certain type of app, you can make a placeholder version quickly with `geenee`.  
 
 
 
@@ -122,7 +122,7 @@ An array of packages that get installed by `npm` for dev.
 Again, see the [sample config file](https://github.com/YizYah/basicNsFrontTemplate/blob/master/config.yml).
 
 # Leaving Versions Dynamic
-A big goal of `ns-flip` is to let you have the latest of everything in your stack, so we encourage this approach rather than providing a hardcoded `package.json` file. On the debit side, you need to be sure to update any code if conflicts arise with the latest versions of packages used.
+A big goal of `geenee` is to let you have the latest of everything in your stack, so we encourage this approach rather than providing a hardcoded `package.json` file. On the debit side, you need to be sure to update any code if conflicts arise with the latest versions of packages used.
 
 If need be, you can of course hardcode the version of a package listed in `mainInstallation` or 
 `devInstallation`, e.g. `'@apollo/react-hoc@3.1.5'` in the [config file for the sample template](https://github.com/YizYah/basicNsFrontTemplate/blob/master/config.yml).

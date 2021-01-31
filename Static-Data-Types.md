@@ -39,7 +39,7 @@ For instance, if `$SAMPLE/src/commands/push.ts`) could be called a `commandFile`
 Make sure that you are generating the proper files.  Of course, they will not contain the proper contents yet.
 
 # Add Specs       
-1. `ns-flip` lets you add a value for `specs` to every static instance.  The value of `specs` can be any object, array of objects, etc.  It will then be passed into the [contextForDynamic of `ns-flip`](Handlebars-in-ns-flip) to be used in your partials and helpers. 
+1. `geenee` lets you add a value for `specs` to every static instance.  The value of `specs` can be any object, array of objects, etc.  It will then be passed into the [contextForDynamic of `geenee`](Handlebars-in-geenee) to be used in your partials and helpers. 
 
     To decide what you need in `spec`, look at a sample instance for the file or files that you want to generate.  Figure out what sorts of data fields you need to generate one.  Then add a `spec` to each static type instance in `$TEMPLATE/sample.ns.yml`.  For instance, this may be the final version:
 
@@ -72,6 +72,6 @@ Make sure that you are generating the proper files.  Of course, they will not co
 
     > **_Note_**: you can also include sections for custom code.  So you shouldn't require your template users to enter huge fields into their ns file.
    
-2. Check out [Handlebars in ns-flip](Handlebars-in-ns-flip) for an understanding of how to modify the file by adding any partials or helpers that you'd like.
+2. Check out [Handlebars in geenee](Handlebars-in-geenee) for an understanding of how to modify the file by adding any partials or helpers that you'd like.
 
 At any point you can [test your template output](Test-Template-Output). Just keep updating it until you are producing a working version of $SAMPLE that was generated from your template!

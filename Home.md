@@ -1,4 +1,4 @@
-The [ns-flip](https://github.com/NoStackApp/ns-flip) CLI supports reapplying templates multiple times to the same code base without losing custom changes.
+The [geenee](https://github.com/YizYah/geenee) CLI supports reapplying templates multiple times to the same code base without losing custom changes.
 
 That potentially divides up the burden of code maintenance. 
 * A developer of a site can focus entirely on custom content, forgetting about the stack.
@@ -16,11 +16,11 @@ Each of the above roles has different needs and receives separate documentation:
 2. [Building a Code Base](Building-Code-Bases)
 3. [Creating Templates](Creating-Templates)
 
-> **_NOTE_** The too has just upgraded from 1.6 to 2.  Please make sure you have the [latest version](https://www.npmjs.com/package/ns-flip).  See the [breaking changes](Changes-In-V2).
+> **_NOTE_** The too has just upgraded from 1.6 to 2.  Please make sure you have the [latest version](https://www.npmjs.com/package/geenee).  See the [breaking changes](Changes-In-V2).
 
 # Connect
-* [Get Help](https://spectrum.chat/ns-flip/support?tab=posts)
-* [Community](https://spectrum.chat/ns-flip)
+* [Get Help](https://github.com/YizYah/geenee/discussions)
+* [Community](https://github.com/YizYah/geenee/discussions)
 * [Planned Changes](Plans)
 
 

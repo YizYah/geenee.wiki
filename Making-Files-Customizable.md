@@ -1,5 +1,5 @@
 
-[![Create Setup Sequence With ns-flip 1.6 Templating010394](http://img.youtube.com/vi/2sb2SbRRoPk/0.jpg)](http://www.youtube.com/watch?v=2sb2SbRRoPk)
+[![Create Setup Sequence With geenee 1.6 Templating010394](http://img.youtube.com/vi/2sb2SbRRoPk/0.jpg)](http://www.youtube.com/watch?v=2sb2SbRRoPk)
 
 # Files That You Can Make Customizable
 This applies to any generated file.  That includes [standard, custom and dynamic](Classifying-Files) files.
@@ -19,7 +19,7 @@ In every hbs file, you can specify sections and custom areas that you want to pr
  It's always better that your users be able to use custom code than to simply replace a section, because custom code sections are unlikely to be affected as much as section replacements when the ns file or the template change in the future.  See the format in [safe custom code](Safe-Custom-Code). The name of each custom section must be unique in any given .hbs file.
 
  ## Default Code
- `ns-flip` does not have a separate delimiter for a default section, because you can achieve the same effect by placing a custom delimiter around the default text.
+ `geenee` does not have a separate delimiter for a default section, because you can achieve the same effect by placing a custom delimiter around the default text.
  
  For instance, if you want the following to be a default styling:
  ```

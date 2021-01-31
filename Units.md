@@ -35,7 +35,7 @@ The data function types tell what is to be done with the data type in the given 
 
 Each data function type is defined by the template.  Your template should contain a list of data function types that you can use. The template specifies types of files generated for each, and contains specific file templates that are used to generate them when you call `ns generate -c $CODE`. 
 
-Technically, a template could create any list of data function types.  In practice, it would probably be the best practice to use some standard ones.  {The `ns-flip` tool is new, and we have not yet resolved the issue.}
+Technically, a template could create any list of data function types.  In practice, it would probably be the best practice to use some standard ones.  {The `geenee` tool is new, and we have not yet resolved the issue.}
 
 # Template Specific Key Values.
 The README of your template should tell you any additional required keys.
@@ -94,4 +94,4 @@ joins:
     to: type2__unit2
 ```
 
-More documentation and functionality for joins is planned, but currently they are not the highest priority because they are actually handled by NoStack on the server side, and ns-flip is a more generic tool for templating.  That said, we plan to add that functionality very soon to templates.  A helper function could be created in the template that changes generated code based on the value of joins.
+More documentation and functionality for joins is planned, but currently they are not the highest priority because they are actually handled by NoStack on the server side, and geenee is a more generic tool for templating.  That said, we plan to add that functionality very soon to templates.  A helper function could be created in the template that changes generated code based on the value of joins.

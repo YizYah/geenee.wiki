@@ -1,5 +1,5 @@
-[NPM Page](https://www.npmjs.com/package/ns-flip)
+[NPM Page](https://www.npmjs.com/package/geenee)
 
-[Home Page](https://ns-flip.nostack.net)
+[Home Page](https://geenee.nostack.net)
 
-[Community](https://spectrum.chat/ns-flip?tab=posts)
+[Community](https://github.com/YizYah/geenee/discussions)

@@ -52,4 +52,4 @@ You can put whatever you’d like in the custom folder.  Just realize that the m
 Also, a template can specify that any list of files or folders are ignored.  Their contents will be preserved through a code generation.
 
 # Requesting Other Options
-If you think that there's a need to modify `ns-flip` to allow something new, please don't be shy.  [Open an issue](https://github.com/NoStackApp/ns-flip/issues) and let us know!  Or ask in our [community](https://spectrum.chat/ns-flip?tab=posts).
+If you think that there's a need to modify `geenee` to allow something new, please don't be shy.  [Open an issue](https://github.com/YizYah/geenee/issues) and let us know!  Or ask in our [community](https://github.com/YizYah/geenee/discussions).

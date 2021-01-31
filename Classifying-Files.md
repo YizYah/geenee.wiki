@@ -1,8 +1,8 @@
-[![Classifying Files With ns-flip 1.6 Templating010394](http://img.youtube.com/vi/g2iekGelfyo/0.jpg)](http://www.youtube.com/watch?v=g2iekGelfyo)
+[![Classifying Files With geenee 1.6 Templating010394](http://img.youtube.com/vi/g2iekGelfyo/0.jpg)](http://www.youtube.com/watch?v=g2iekGelfyo)
 
 
 # File Types
-`ns-flip` supports any combination of three types of files:
+`geenee` supports any combination of three types of files:
 * **standard**: the same file will appear (but maybe with custom sections) in every generated code base.
 * **custom static**: the number of files will vary from code base to code base, but are static.
 * **custom dynamic**: the number of files will vary even within a single code base, being determined dynamically.
