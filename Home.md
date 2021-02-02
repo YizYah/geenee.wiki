@@ -1,6 +1,6 @@
 The [geenee](https://github.com/YizYah/geenee) CLI supports reapplying templates multiple times to the same code base without losing custom changes.
 
-That potentially divides up the burden of code maintenance. 
+That divides up the burden of code maintenance. 
 * A developer of a site can focus entirely on custom content, forgetting about the stack.
  * A template maintainer can handle the higher-level architecting and package updates.  Normally, someone enthusiastic about a particular stack or framework will do that better than the rest of us.
  * A programmer can handle specific custom changes without breaking anything. 
