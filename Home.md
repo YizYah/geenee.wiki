@@ -1,4 +1,4 @@
-The [geenee](https://github.com/YizYah/geenee) CLI supports reapplying templates multiple times to the same code base without losing custom changes.[test for text]
+The [geenee](https://github.com/YizYah/geenee) CLI supports reapplying templates multiple times to the same code base without losing custom changes.
 
 That potentially divides up the burden of code maintenance. 
 * A developer of a site can focus entirely on custom content, forgetting about the stack.
