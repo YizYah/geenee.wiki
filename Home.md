@@ -16,8 +16,6 @@ Each of the above roles has different needs and receives separate documentation:
 2. [Building a Code Base](Building-Code-Bases)
 3. [Creating Templates](Creating-Templates)
 
-> **_NOTE_** The too has just upgraded from 1.6 to 2.  Please make sure you have the [latest version](https://www.npmjs.com/package/geenee).  See the [breaking changes](Changes-In-V2).
-
 # Connect
 * [Get Help](https://github.com/YizYah/geenee/discussions)
 * [Community](https://github.com/YizYah/geenee/discussions)
