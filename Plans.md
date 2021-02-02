@@ -9,7 +9,7 @@
 * Instructions for using a template added to the `meta` directory.
 * Input fields in `ns.yml` files to accept fields defined in another file. 
 * `ns.yml` interactive generator.
-* Add to config a `vars` list that allows for various variables in `setupSequence`.  Currently, just `$codeDir` is supported. 
+* Add to config a `vars` list that allows for various variables in `setupSequence`.  Currently, just `$codeDir` is supported.
 
 
 # Suggestions
