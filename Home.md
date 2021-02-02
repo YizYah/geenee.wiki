@@ -1,5 +1,7 @@
 The [geenee](https://github.com/YizYah/geenee) CLI supports reapplying templates multiple times to the same code base without losing custom changes.
 
+![banner](images/geenee-banner-wiki.gif)
+
 That potentially divides up the burden of code maintenance. 
 * A developer of a site can focus entirely on custom content, forgetting about the stack.
  * A template maintainer can handle the higher-level architecting and package updates.  Normally, someone enthusiastic about a particular stack or framework will do that better than the rest of us.
@@ -16,6 +18,7 @@ Each of the above roles has different needs and receives separate documentation:
 2. [Building a Code Base](Building-Code-Bases)
 3. [Creating Templates](Creating-Templates)
 
+> **_NOTE_** The too has just upgraded from 1.6 to 2.  Please make sure you have the [latest version](https://www.npmjs.com/package/geenee).  See the [breaking changes](Changes-In-V2).
+
 # Connect
-* [Get Help](https://github.com/YizYah/geenee/discussions)
 * [Community](https://github.com/YizYah/geenee/discussions)
