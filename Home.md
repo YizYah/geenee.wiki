@@ -21,10 +21,3 @@ Each of the above roles has different needs and receives separate documentation:
 # Connect
 * [Get Help](https://github.com/YizYah/geenee/discussions)
 * [Community](https://github.com/YizYah/geenee/discussions)
-* [Planned Changes](Plans)
-
-
-<figure class="video_container">
-  <iframe width="480" height="360" src="https://www.youtube.com/embed/_Wg1J9KKvns" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-
