@@ -1,4 +1,4 @@
-![directory](images/directory.gif)
+![directory](images/directory1.gif)
 
 The `standard` directory gets reproduced into a code base by `geenee`.  It consists of a hierarchy of subdirectories and handlebars files.
 
