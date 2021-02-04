@@ -1,3 +1,5 @@
+![folder](images/folder.gif)
+
 A template is a directory with certain expected files and folders.  You can add as many other files as you like.
 
 If you are following the [steps for creating templates](Creating-Templates), you should have defined `$TEMPLATE` as a variable for a directory.

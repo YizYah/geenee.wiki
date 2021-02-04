@@ -1,3 +1,5 @@
+![banner](images/geenee-banner-wiki.gif)
+
 The [geenee](https://github.com/YizYah/geenee) CLI supports reapplying templates multiple times to the same code base without losing custom changes.
 
 That divides up the burden of code maintenance. 
@@ -8,7 +10,7 @@ That divides up the burden of code maintenance.
 <a name="distributed-maintenance"></a>
 ![](images/distributed-maintenance-2.x.png)
 
-There are several [use cases](Uses) that benefit.
+There are several [cases](Uses) that benefit.
 
 # Documentation
 Each of the above roles has different needs and receives separate documentation:
@@ -17,5 +19,4 @@ Each of the above roles has different needs and receives separate documentation:
 3. [Creating Templates](Creating-Templates)
 
 # Connect
-* [Get Help](https://github.com/YizYah/geenee/discussions)
-* [Community](https://github.com/YizYah/geenee/discussions)
+* Get help in the [community](https://github.com/YizYah/geenee/discussions)!

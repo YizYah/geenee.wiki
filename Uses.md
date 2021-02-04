@@ -1,6 +1,8 @@
 There are a number of common use cases for `geenee`.  Most take advantage of [distributed maintenance](Home#distributed-maintenance).
 
 # Promotion
+![promotions](images/promotions.gif)
+
 Maybe you want to promote a particular framework or tool with templates.
 
 By letting someone create them easily, you open the door for many adopters.
@@ -26,6 +28,5 @@ Sometimes, when a tool that you used makes a major breaking release, it can be h
   
 Sometimes, you find that you want to update your architecture entirely.  In some cases, the custom code that you are porting might be very small. You may even be able to replace your template while reusing the same custom code. 
 
-[Home Page for Documentation](Home)
-
-[NPM Page](https://www.npmjs.com/package/geenee)
+* [Home Page for Documentation](Home)
+* [NPM Page](https://www.npmjs.com/package/geenee)

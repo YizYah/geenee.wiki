@@ -1,6 +1,3 @@
-
-[![Create Setup Sequence With geenee 1.6 Templating010394](http://img.youtube.com/vi/2sb2SbRRoPk/0.jpg)](http://www.youtube.com/watch?v=2sb2SbRRoPk)
-
 # Files That You Can Make Customizable
 This applies to any generated file.  That includes [standard, custom and dynamic](Classifying-Files) files.
 

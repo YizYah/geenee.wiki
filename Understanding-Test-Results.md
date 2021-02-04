@@ -1,6 +1,8 @@
+![test](images/checklist.gif)
+
 # The Risk of Ignoring Check Results
 
-> **_Warning_** When `ns generate` is called, any modifications to the code not done correctly will be gone!
+> **_Warning_**: When `ns generate` is called, any modifications to the code not done correctly will be gone!
 
 You can change anything in generated code, and it will run properly, so you may think everything is fine.  The problem is that if you don't follow the rules for [safe custom code](Safe-Custom-Code), your changes will likely disappear when the code gets regenerated.   
 

@@ -1,6 +1,3 @@
-[![Classifying Files With geenee 1.6 Templating010394](http://img.youtube.com/vi/g2iekGelfyo/0.jpg)](http://www.youtube.com/watch?v=g2iekGelfyo)
-
-
 # File Types
 `geenee` supports any combination of three types of files:
 * **standard**: the same file will appear (but maybe with custom sections) in every generated code base.

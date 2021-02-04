@@ -15,15 +15,12 @@ Here are the steps to create a template:
     ``` 
     and answer the questions there.
     
-[![Getting Started with geenee 1.6 Templating](http://img.youtube.com/vi/_Wg1J9KKvns/0.jpg)](http://www.youtube.com/watch?v=_Wg1J9KKvns)
 
 # Create Setup Sequence
 Follow the instructions to [create your own setup sequence](Setup-Sequence).
 
 In short, when you called `ns newtemplate` you identified a `$SAMPLE` code base from which you would like to template.  Soon `$TEMPLATE` will be generating `$CODE` by running any third party clis (such as create-react-app) used to create sample and adds other needed packages. 
 
-    
-[![Create Setup Sequence With geenee 1.6 Templating010394](http://img.youtube.com/vi/KI_VdYiaxlA/0.jpg)](http://www.youtube.com/watch?v=KI_VdYiaxlA)
 
 
 <a name="decide-needed-files"></a>
@@ -37,4 +34,4 @@ Although it's not technically required, in practice a [README file](README-File)
 # Support
 Please [ask for help from our new community](https://github.com/YizYah/geenee/discussions) or feel free to [open an issue](https://github.com/YizYah/geenee/issues/new).
 
-Also, please contact us at `info@nostack.net` if you have suggestions or want us to see what you've created--could be we'll promote some examples soon. ☺ 
+Also, please contact us at `info@nostack.net` if you have suggestions or want us to see what you've created. It could be that we'll promote some examples soon. ☺ 
