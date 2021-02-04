@@ -4,4 +4,4 @@ As of today, your README is the way that template users will know what to put in
 * Required Inputs
 * Anything else they should know to get the template to work.
 
-Here is a [sample README](https://github.com/YizYah/basicNsFrontTemplate/blob/master/README).
+Here is a [sample README](https://github.com/YizYah/ts-packrat/blob/main/README.md).
