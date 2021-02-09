@@ -1,3 +1,5 @@
+![readme](images/readme.gif)
+
 # Create a README File
 As of today, your README is the way that template users will know what to put into their ns file.  (An automatically generated file in the `meta` directory is also planned.)  So you need to be sure to tell them minimally:
 * Data Type Categories

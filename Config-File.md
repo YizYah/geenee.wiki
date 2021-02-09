@@ -1,3 +1,5 @@
+![config](images/config.gif)
+
 Every template needs a config file, which is `$TEMPLATE/config.yml`.  If you haven't worked much with yaml files, take a minute to [learn YAML](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html).
 
 Check out the [sample config file](https://github.com/YizYah/basicNsFrontTemplate/blob/master/config.yml) for an example.

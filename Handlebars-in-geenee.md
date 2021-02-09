@@ -1,3 +1,5 @@
+![handlebar](images/handlebars.gif)
+
 Once you know the basics of [Handlebars](https://handlebarsjs.com/guide/), the following should be clear.  You need to understand the meaning of partials, helpers, and contextForDynamic.
 
 # Partials
