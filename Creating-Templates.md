@@ -9,12 +9,10 @@ Here are the steps to create a template:
     ```
    Alternatively, run `npx geenee` instead of `ns` when calling commands.
    
-2. call
+2. use [copykat](https://www.npmjs.com/package/copykat) to generate from a sample code base.
     ```console
-    ns newtemplate
-    ``` 
-    and answer the questions there.
-    
+    npx copycat pounce $MODEL_DIR -t $TEMPLATE_DIR
+    ```
 
 # Create Setup Sequence
 Follow the instructions to [create your own setup sequence](Setup-Sequence).
