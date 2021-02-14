@@ -1,3 +1,5 @@
+![directory](images/directory1.gif)
+
 The `standard` directory gets reproduced into a code base by `geenee`.  It consists of a hierarchy of subdirectories and handlebars files.
 
 The handlebars files should contain the name of the file to generate with an appended `.hbs` extension (for instance, `App.jsx.hbs` will generate an `App.jsx` file).

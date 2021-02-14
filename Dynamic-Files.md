@@ -1,3 +1,5 @@
+![document](images/document2.gif)
+
 # Analyse Repeated Structure of Files
 You need to abstract out the general structure of your dynamic components needed.  Subdivide the dynamic files into standard sections and [develop partials](Handlebars-in-geenee) for each section.
 

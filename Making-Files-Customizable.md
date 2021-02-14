@@ -1,3 +1,5 @@
+![customize](images/customize.gif)
+
 # Files That You Can Make Customizable
 This applies to any generated file.  That includes [standard, custom and dynamic](Classifying-Files) files.
 

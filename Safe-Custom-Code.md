@@ -1,3 +1,5 @@
+![code](images/code.gif)
+
 Your changes need to follow the guidelines below for your modifications to be preserved permanently. You need to understand them, and to test your code regularly using `ns check $CODE`.
 
 The following types of changes are preserved:

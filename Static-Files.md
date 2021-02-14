@@ -1,3 +1,5 @@
+![file](images/document1.gif)
+
 Static custom files can be included in a template, and can be declared in an ns file using the `static` key.
 
 # Static File Types

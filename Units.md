@@ -1,3 +1,5 @@
+![units](images/units.gif)
+
 If your code will display query results from a server, you will probably need to add at least one unit to your ns file. 
 
 You can ignore this section altogether if your template does not support dynamic data.  (Or if your own code base does not use that capability.)
