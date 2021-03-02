@@ -2,12 +2,20 @@
 ![steps](images/base-code-steps.png)
 
 # Create Code Base
-You can either keep using `npx geenee` or you can install the cli and just use `ns` for every call: `npm i -g geenee`
+
+---
+**_NOTE_** You can either keep using `npx geenee` or you can install the cli: `npm i -g geenee`.
     
 Installing it globally will make it faster.  On the other hand, you won't automatically have the latest version of `geenee` when you use it.
 
-2. Install your template.  For instance, this [sample template](https://github.com/YizYah/basicNsFrontTemplate) is used in the examples below.:
-    ```
+---
+
+You can install your template locally if it comes without a cli version.  
+
+If you have a template that it packed within an installer, you can simply run that installer.  For instance, you can use [ts-packrat](https://www.npmjs.com/package/ts-packrat). 
+
+This [sample template](https://github.com/YizYah/basicNsFrontTemplate) to be installed locally
+is used in the examples below.:
    mkdir ~/ns
    TEMPLATES=~/ns/templates
    mkdir $TEMPLATES

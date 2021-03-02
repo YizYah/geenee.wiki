@@ -1,30 +1,6 @@
-Here are the steps to create a template:
-
-![steps](images/create-template-steps.png)
-
-# Create New Template
-1. Install the cli:
-    ```console
-    npm i -g geenee
-    ```
-   Alternatively, run `npx geenee` instead of `ns` when calling commands.
-   
-2. use [copykat](https://www.npmjs.com/package/copykat) to generate from a sample code base.
-    ```console
-    npx copycat pounce $MODEL_DIR -t $TEMPLATE_DIR
-    ```
-
-# Create Setup Sequence
-Follow the instructions to [create your own setup sequence](Setup-Sequence).
-
-In short, when you called `ns newtemplate` you identified a `$SAMPLE` code base from which you would like to template.  Soon `$TEMPLATE` will be generating `$CODE` by running any third party clis (such as create-react-app) used to create sample and adds other needed packages. 
-
-
+Use [copykat](https://www.npmjs.com/package/copykat) to guide you through the process of creating a template from a sample code base.
 
 <a name="decide-needed-files"></a>
-
-# Add Files
-Follow the instructions to [add your needed files](Add-Files-For-Customization).  You keep calling `diff` on `$SAMPLE` and `$CODE` and making them more and more equivalent until you have a version of the working code that was produced by the template.
 
 # Create a Readme File
 Although it's not technically required, in practice a [README file](README-File) is necessary to explain how to use the template.  Actually, `ns newtemplate` generated a stub for you. 
