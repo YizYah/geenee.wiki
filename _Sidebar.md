@@ -15,7 +15,6 @@
 
 # Template Creation
 * [Steps](Creating-Templates)
-* [Handlebars in `geenee`](Handlebars-in-geenee)
 * Detailed Info
     * [Basic Folder Structure](Basic-Folder-Structure)
     * [Setup Sequence](Setup-Sequence)
